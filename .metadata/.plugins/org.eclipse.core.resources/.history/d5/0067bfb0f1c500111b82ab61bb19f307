@@ -1,0 +1,28 @@
+package serializationpack;
+
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.ObjectOutputStream;
+
+public class SerializationDemo {
+
+	public static void main(String[] args) {
+		
+		Employee emp=new Employee(101, "Anu", 35000);
+		
+//		serialization
+//		convert the employee object into byte stream
+//		and save it to employee.ser
+		
+		try(ObjectOutputStream out=new ObjectOutputStream(new FileOutputStream("employee.ser"))){
+			out.writeObject(emp);  //write the obj in to file
+			
+			System.out.println(new java.io.File("employee.ser").getAbsolutePath());
+			System.out.println("Serialization complete");
+		}catch (IOException e) {
+			e.printStackTrace();
+		}
+		
+	}
+
+}

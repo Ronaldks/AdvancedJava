@@ -1,0 +1,12 @@
+package fileiopack;
+
+public class FileDemo {
+
+	public static void main(String[] args) {
+		// TO write data to the .txt file
+		String path = "D:\Java_spring_Ronald\Softwares\WORKSPACE\javaio\student.txt";
+		FileWriter writer=new  FileWriter();
+
+	}
+
+}

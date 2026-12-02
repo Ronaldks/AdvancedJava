@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;padipppack.Customer&apos; to &apos;Customerrr&apos;&#x0D;&#x0A;- Original project: &apos;MODULE_3_THREADS&apos;&#x0D;&#x0A;- Original element: &apos;padipppack.Customer&apos;&#x0D;&#x0A;- Renamed element: &apos;padipppack.Customerrr&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Customer&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;padipppack{WaiterCustomer.java[Customer" matchStrategy="1" name="Customerrr" qualified="false" references="true" similarDeclarations="false" stamp="1791107817751" textual="false" version="1.0"/>
+</session>

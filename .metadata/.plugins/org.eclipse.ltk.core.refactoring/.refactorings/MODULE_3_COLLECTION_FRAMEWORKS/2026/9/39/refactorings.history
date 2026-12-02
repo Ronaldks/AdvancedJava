@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;comparatorpack.Driver&apos; to &apos;Driverr&apos;&#x0D;&#x0A;- Original project: &apos;MODULE_3_COLLECTION_FRAMEWORKS&apos;&#x0D;&#x0A;- Original element: &apos;comparatorpack.Driver&apos;&#x0D;&#x0A;- Renamed element: &apos;comparatorpack.Driverr&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Driver&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;comparatorpack{TruckDriverProgram.java[Driver" matchStrategy="1" name="Driverr" qualified="false" references="true" similarDeclarations="false" stamp="1790182850923" textual="false" version="1.0"/>
+</session>

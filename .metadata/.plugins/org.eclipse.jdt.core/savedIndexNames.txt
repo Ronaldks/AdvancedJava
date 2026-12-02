@@ -1,0 +1,9 @@
+INDEX VERSION 1.134+D:\Java_spring_Ronald\Softwares\WORKSPACE\LUMINAR-JDK-17-ECLIPSE-2023-12-R-ADVANCED-JAVA\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+2402965629.index
+3590923925.index
+47210171.index
+1868760691.index
+2994220487.index
+3027718491.index
+3367602190.index
